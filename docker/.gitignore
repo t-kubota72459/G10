@@ -1,0 +1,32 @@
+# Backup files
+backups/
+*.tar.gz
+
+# Node-RED runtime data
+node_red_data/
+node-red-data/
+node_modules/
+
+# SQLite database files
+*.db
+*.db-journal
+*.db-wal
+*.db-shm
+*.sqlite
+*.sqlite3
+
+# Local environment settings
+.env
+.env.local
+
+# Node-RED credentials
+flows_cred.json
+*_cred.json
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Windows system files
+Thumbs.db
+desktop.ini
