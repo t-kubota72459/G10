@@ -43,7 +43,7 @@ PowerShellで次のコマンドを実行する。
 
 ```powershell
 cd I:\
-git clone https://github.com/t-kubota72459/G10.git
+git clone -b docker-dist --single-branch --depth 1 https://github.com/t-kubota72459/G10.git
 ```
 
 個人用Iドライブに `G10` フォルダが作成される。エクスプローラーで `I:\G10\docker` を開き、`compose.yaml`、`start.cmd`、`stop.cmd` があることを確認する。
