@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 330" font-family="Meiryo, Noto Sans CJK JP, sans-serif">
+<rect width="800" height="330" rx="12" fill="white"/>
+<g stroke="#52677b" stroke-width="2.5" fill="none"><path d="M400 67 V95 M400 137 V165 H100 M400 165 H700 M100 165 V192 M300 165 V192 M500 165 V192 M700 165 V192"/>
+<path d="M100 234 V266"/><path d="M300 234 V266"/><path d="M500 234 V266"/><path d="M700 234 V266"/>
+</g>
+<g text-anchor="middle" fill="#20364d" font-size="21">
+<rect x="245" y="15" width="310" height="52" rx="8" fill="#edf4fa" stroke="#2463a0" stroke-width="2"/><text x="400" y="48" font-weight="bold">代表PC / Node-RED</text>
+<rect x="265" y="95" width="270" height="42" rx="7" fill="#e6edf4" stroke="#52677b"/><text x="400" y="122">スイッチングハブ</text>
+<rect x="25" y="192" width="150" height="42" rx="7" fill="#edf4fa" stroke="#2463a0"/><text x="100" y="219" font-weight="bold">PLC 1</text><rect x="15" y="266" width="170" height="46" rx="7" fill="#e6edf4" stroke="#52677b"/><text x="100" y="295">KENTEI 1</text>
+<rect x="225" y="192" width="150" height="42" rx="7" fill="#edf4fa" stroke="#2463a0"/><text x="300" y="219" font-weight="bold">PLC 2</text><rect x="215" y="266" width="170" height="46" rx="7" fill="#e6edf4" stroke="#52677b"/><text x="300" y="295">KENTEI 2</text>
+<rect x="425" y="192" width="150" height="42" rx="7" fill="#edf4fa" stroke="#2463a0"/><text x="500" y="219" font-weight="bold">PLC 3</text><rect x="415" y="266" width="170" height="46" rx="7" fill="#e6edf4" stroke="#52677b"/><text x="500" y="295">KENTEI 3</text>
+<rect x="625" y="192" width="150" height="42" rx="7" fill="#edf4fa" stroke="#2463a0"/><text x="700" y="219" font-weight="bold">PLC 4</text><rect x="615" y="266" width="170" height="46" rx="7" fill="#e6edf4" stroke="#52677b"/><text x="700" y="295">KENTEI 4</text>
+</g></svg>

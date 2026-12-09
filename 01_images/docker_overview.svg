@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="650" viewBox="0 0 900 650">
+<defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto-start-reverse"><path d="M0 0 L8 4 L0 8" fill="none" stroke="#34465b" stroke-width="1.4"/></marker></defs>
+<rect width="900" height="650" fill="white"/>
+<g font-family="Meiryo, Noto Sans CJK JP, sans-serif" fill="#20334b" font-size="23">
+<rect x="15" y="15" width="870" height="620" rx="16" fill="#f8fafc" stroke="#8190a2" stroke-width="2"/>
+<text x="38" y="53" font-weight="bold" font-size="27">Windows PC</text>
+<rect x="525" y="38" width="320" height="94" rx="9" fill="white" stroke="#8190a2" stroke-width="2"/>
+<g text-anchor="middle"><text x="685" y="76" font-weight="bold">Webブラウザ</text><text x="685" y="108" font-size="21">localhost:1881</text></g>
+<rect x="38" y="173" width="824" height="440" rx="12" fill="#edf6ff" stroke="#347fc2" stroke-width="2"/>
+<text x="58" y="208" font-weight="bold" fill="#2467a5">Docker Desktop</text>
+<rect x="65" y="243" width="285" height="130" rx="9" fill="#dcecff" stroke="#347fc2" stroke-width="2"/>
+<rect x="525" y="243" width="310" height="130" rx="9" fill="#dcecff" stroke="#347fc2" stroke-width="2"/>
+<g text-anchor="middle"><text x="207" y="278" font-weight="bold">イメージ</text><text x="207" y="312">Node-RED 4.1.5</text><text x="207" y="344" font-size="20">実行環境のひな型</text><text x="680" y="278" font-weight="bold">コンテナ</text><text x="680" y="312">Node-RED</text><text x="680" y="344" font-size="20">実行環境</text></g>
+<g stroke="#34465b" stroke-width="2.3" fill="none" marker-end="url(#arrow)"><path d="M350 309 H518"/><path d="M685 139 V236" marker-start="url(#arrow)"/><path d="M680 380 V484" marker-start="url(#arrow)"/><path d="M225 479 V426 H550 V380" stroke-dasharray="7 5"/></g>
+<text x="435" y="294" text-anchor="middle" font-size="20">作成</text><text x="700" y="190" font-size="19">HTTP</text><text x="700" y="438" font-size="21">/data</text>
+<rect x="65" y="480" width="320" height="110" rx="9" fill="white" stroke="#8190a2" stroke-width="2" stroke-dasharray="7 5"/>
+<g text-anchor="middle"><text x="225" y="512" font-weight="bold">Docker Compose</text><text x="225" y="543" font-size="21">compose.yaml</text><text x="225" y="573" font-size="20">構成・起動・停止</text></g>
+<path d="M525 505 V568 C525 596 835 596 835 568 V505" fill="#d9f1e7" stroke="#38896d" stroke-width="2"/>
+<ellipse cx="680" cy="505" rx="155" ry="17" fill="#e7f7ef" stroke="#38896d" stroke-width="2"/>
+<g text-anchor="middle"><text x="680" y="548" font-weight="bold">ボリューム</text><text x="680" y="577" font-size="20">フロー・設定の保存</text></g>
+</g></svg>
